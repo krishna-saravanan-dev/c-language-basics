@@ -1,11 +1,17 @@
 #include <stdio.h>
 int main () {
-    int a[]={12,34,54,5,23};
+    int n;
+    printf("enter the number of elements in the array: ");
+    scanf("%d",&n);
+    int a[n];
+    for (int i=0;i<n;i++) {
+        printf("enter number %d : ",i+1);
+        scanf("%d",&a[i]);}
     int *ptr=a;
     int sum=0;
-    for (int i=0;i<5;i++) {
+    for (int i=0;i<n;i++) {
         sum += *ptr;
-        printf("%u\n",*ptr);
+        printf("number %d : %u\n",i+1,*ptr);
         ptr++;
 
     }
