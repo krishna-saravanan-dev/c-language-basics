@@ -1,0 +1,28 @@
+#include <stdio.h>
+int main () {
+    // taking input
+    int n;
+    printf("enter the number of elements in the array: ");
+    scanf("%d",&n);
+
+    //creating an array
+    int a[n];
+
+    for (int i=0;i<n;i++) {
+        printf("enter number %d : ",i+1);
+        scanf("%d",&a[i]);
+    };
+
+    // pointing last number
+    int *ptr=a+(n-1);
+
+    //printing array in reverse
+    for (int i=0;i<n;i++) {
+        printf("%d\t",*ptr);
+        ptr--;
+
+    }
+    printf("\n");
+    return 0;
+    
+}
