@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main () {
+    int a[]={12,34,54,5,23};
+    int *ptr=a;
+    int sum=0;
+    for (int i=0;i<5;i++) {
+        sum += *ptr;
+        printf("%u\n",*ptr);
+        ptr++;
+
+    }
+    printf("sum = %d\n",sum);
+    return 0;
+    
+}
