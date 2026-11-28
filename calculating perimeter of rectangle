@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main () {
+    // taking input
+    int a;
+    int b;
+
+    printf("enter length of rectangle (in m): ");
+    scanf("%d",&a);
+    printf("enter breadth of rectangle (in m): ");
+    scanf("%d",&b);
+
+    //calculating perimeter
+    int p;
+    p=2*(a+b);
+    printf("the perimeter of rectangle = %d",p);}
