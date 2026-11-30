@@ -1,0 +1,27 @@
+#include <stdio.h>
+int main() {
+
+    int r;
+    printf("enter the number of elements in the array : " );
+    scanf("%d",&r);
+    
+    int arr[r];
+    for (int i=0;i<=r-1;i++) {
+        printf("enter element %d : ",i+1);
+        scanf("%d",&arr[i]);
+
+    }
+
+    int max=arr[0];
+
+    for (int i =1;i<=r-1;i++) {
+        if (arr[i] > max) {
+            max=arr[i];
+        }
+    }
+
+    printf("the largest number in the array is %d\n",max);
+
+    return 0;
+
+}
