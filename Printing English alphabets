@@ -1,0 +1,36 @@
+#include <stdio.h>
+
+int main() {
+
+    char Letter = 'A';
+    char *Ptr = &Letter;
+
+    char letter = 'a';
+    char *ptr = &letter;
+
+    printf("Uppercase English Alphabets in order : ");
+    printf("\n");
+
+    while (*Ptr <='Z') {
+        printf("%c ",*Ptr);
+        (*Ptr)++;
+
+    }
+    printf("\n");
+    printf("\n");
+
+
+    printf("Lowerrcase English Alphabets in order : ");
+    printf("\n");
+
+    while (*ptr <='z') {
+        printf("%c ",*ptr);
+        (*ptr)++;
+
+    }
+
+
+
+    return 0;
+
+}
