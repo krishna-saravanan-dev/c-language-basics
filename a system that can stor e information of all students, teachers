@@ -1,0 +1,63 @@
+#include <stdio.h>
+
+struct Student {
+    int rollNo;
+    char Name[100];
+    char department[50];
+    float CGPA;
+};
+
+struct Faculty {
+    int EmpID;
+    char Name[100];
+    char Subject[50];
+    int salary;
+};
+
+int main() {
+    int n;
+    printf("How many students : ");
+    scanf("%d",&n);
+    struct Student s[n];
+
+    printf("\n");
+
+    for (int i=0;i<n;i++) {
+        printf("Enter the details of student %d : ",i+1);
+        scanf("%d %s %s %f", &s[i].rollNo,s[i].Name,s[i].department,&s[i].CGPA);
+    }
+
+    printf("\n");
+    
+    int m;
+    printf("How many teachers : ");
+    scanf("%d",&m);
+    struct Faculty t[m];
+
+    printf("\n");
+    for (int i=0;i<m;i++) {
+        printf("Enter the details of teacher %d : ",i+1);
+        scanf("%d %s %s %d", &t[i].EmpID,t[i].Name,t[i].Subject,&t[i].salary);
+    }
+
+
+    printf("\n");
+    
+    printf("Student details : \n");
+    printf("\n");
+    for (int i =0;i<n;i++) {
+        printf("Roll Number : %d | Name : %s | Department : %s | CGPA : %.2f \n",s[i].rollNo,s[i].Name,s[i].department,s[i].CGPA);
+    }
+
+    printf("\n");
+    
+    printf("Faculty details : \n");
+    printf("\n");
+    for (int i =0;i<n;i++) {
+        printf("Employee ID : %d | Name : %s | Subject : %s | Salary : %d \n",t[i].EmpID,t[i].Name,t[i].Subject,t[i].salary);
+    }
+
+    return 0;
+
+
+}
