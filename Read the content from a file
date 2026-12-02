@@ -1,0 +1,31 @@
+#include <stdio.h>
+
+int main() {
+    FILE *fptr;
+    char str[5000];
+    char file[100];
+
+    printf("enter the file name : ");
+    scanf("%s",file);
+
+
+    fptr=fopen(file,"r");
+
+    printf("\n");
+
+    if (fptr == NULL) {
+        printf("Error : Could not open the file. Make sure the file exists\n");
+    }
+
+    else {printf("File content : \n");
+
+    while (fgets(str,sizeof(str),fptr) != NULL) {
+        printf("%s",str);
+    }
+
+    fclose(fptr);}
+
+    return 0;
+
+
+}
