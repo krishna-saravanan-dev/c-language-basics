@@ -1,0 +1,54 @@
+#include <stdio.h>
+
+ struct Employee {
+        char ID[500];
+        char Name[100];
+        int Salary;
+    };
+
+int main() {
+
+    int n;
+    printf("How many employees are present : ");
+    scanf("%d",&n);
+    
+    getchar();
+    
+    struct Employee s[n];
+
+    for(int i =0;i<n;i++) {
+        printf("Enter the details of Employee %d : \n",i+1);
+        printf("\n");
+        printf("Employee ID : ");
+        fgets(s[i].ID,sizeof(s[i].ID),stdin);
+        printf("Employee Name : ");
+        fgets(s[i].Name,sizeof(s[i].Name),stdin); 
+        printf("Salary of Employee : ");
+        scanf("%d",&s[i].Salary);
+        printf("\n");
+
+        getchar();
+
+    }
+
+    printf("\n");
+
+    printf("Employees with Salary more than 50000 : \n");
+
+    printf("\n");
+
+    int max = 50000;
+    for (int i =0;i<n;i++) {
+        if (s[i].Salary > max) {
+            printf("Employee ID : %s",s[i].ID);
+            printf("Employee NAme : %s",s[i].Name);
+            printf("Employee Salary : %d",s[i].Salary);
+            
+        }
+    }
+
+    return 0;
+
+    }
+
+    
